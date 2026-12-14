@@ -1,0 +1,9 @@
+{
+  "name": "luatlab-phap-luat-dai-cuong-cuoi-ky",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate-questions.mjs"
+  }
+}
